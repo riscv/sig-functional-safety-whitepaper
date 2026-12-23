@@ -49,9 +49,9 @@ the time up to some agreed-upon threshold, providing a limited degree of freedom
 from interference (a "soft" or "best-effort" guarantee).
 
 Note that mechanisms intended to control QoS features could be used maliciously,
-and hence, bring security concerns. Hence, knobs providing control of QoS and 
-resource allocation should only be allowed to be modified by authorized users, 
-and respecting security domain boundaries. 
+and hence, bring security concerns. Therefore, knobs providing control of QoS and
+resource allocation should only be allowed to be modified by authorized users,
+and respecting security domain boundaries.
 
 This document covers QoS features in the context of tasks (referred to as
 application in CAST 32-A cite:[cast32:2016]) with safety requirements.
