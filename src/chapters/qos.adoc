@@ -48,6 +48,11 @@ interference (a "hard" guarantee), or allow the system to miss targets some of
 the time up to some agreed-upon threshold, providing a limited degree of freedom
 from interference (a "soft" or "best-effort" guarantee).
 
+Note that mechanisms intended to control QoS features could be used maliciously,
+and hence, bring security concerns. Hence, knobs providing control of QoS and 
+resource allocation should only be allowed to be modified by authorized users, 
+and respecting security domain boundaries. 
+
 This document covers QoS features in the context of tasks (referred to as
 application in CAST 32-A cite:[cast32:2016]) with safety requirements.
 
@@ -170,6 +175,8 @@ The two types of identifiers defined by the [.extension]#Ssqosid# extension are:
   resources.
   Each task with such RCID gets access to a specific service level (QoS) from
   those resources, and shares them with all other tasks with the same RCID.
+  Note, however, that, while RCIDs identify resource-control contexts, they do
+  not define how the defined behavior is enforced.
 ** Example: RCID1 can correspond to 25% bandwidth of a bus, ways 1 and 2 of a
    shared L2 cache, and 8 entries in the request queue of the memory controller.
    RCID2 could correspond to 50% of bandwidth, ways 3 and 4, and 16 entries.
